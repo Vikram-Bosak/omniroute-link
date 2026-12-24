@@ -1,0 +1,16 @@
+{
+  "updated_at": "2026-12-24T10:49:34Z",
+  "omniroute": {
+    "name": "OmniRoute",
+    "url": "https://unix-pubmed-frames-civilization.trycloudflare.com",
+    "dashboard": "https://unix-pubmed-frames-civilization.trycloudflare.com/dashboard",
+    "login": "https://unix-pubmed-frames-civilization.trycloudflare.com/login",
+    "api": "https://unix-pubmed-frames-civilization.trycloudflare.com/v1"
+  },
+  "freellmapi": {
+    "name": "FreeLLMAPI",
+    "url": "",
+    "dashboard": "",
+    "api": ""
+  }
+}
