@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:49:34Z",
+  "updated_at": "2026-12-24T10:51:11Z",
   "omniroute": {
     "name": "OmniRoute",
     "url": "https://unix-pubmed-frames-civilization.trycloudflare.com",
@@ -9,8 +9,8 @@
   },
   "freellmapi": {
     "name": "FreeLLMAPI",
-    "url": "",
-    "dashboard": "",
-    "api": ""
+    "url": "https://benz-current-visitor-pic.trycloudflare.com",
+    "dashboard": "https://benz-current-visitor-pic.trycloudflare.com",
+    "api": "https://benz-current-visitor-pic.trycloudflare.com/v1"
   }
 }
