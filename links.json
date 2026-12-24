@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:51:51Z",
+  "updated_at": "2026-12-24T13:15:45Z",
   "omniroute": {
     "name": "OmniRoute",
     "url": "https://unix-pubmed-frames-civilization.trycloudflare.com",
@@ -12,5 +12,11 @@
     "url": "https://benz-current-visitor-pic.trycloudflare.com",
     "dashboard": "https://benz-current-visitor-pic.trycloudflare.com",
     "api": "https://benz-current-visitor-pic.trycloudflare.com/v1"
+  },
+  "ninerouter": {
+    "name": "9Router",
+    "url": "https://assured-retrieved-provider-discretion.trycloudflare.com",
+    "dashboard": "https://assured-retrieved-provider-discretion.trycloudflare.com",
+    "api": "https://assured-retrieved-provider-discretion.trycloudflare.com/v1"
   }
 }
